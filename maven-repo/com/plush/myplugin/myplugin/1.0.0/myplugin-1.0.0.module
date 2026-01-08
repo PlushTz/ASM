@@ -1,0 +1,82 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.plush.myplugin",
+    "module": "myplugin",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.9.23"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "myplugin-1.0.0.jar",
+          "url": "myplugin-1.0.0.jar",
+          "size": 3588,
+          "sha512": "0eb9e6677c944c74ae0bac002b9f98b923e3e13280b4630bba408111a8778b0b3c051c536269f1d54a3650ae7eee3890a622483b6138d66662f26b6980243692",
+          "sha256": "54a892c2be4511fecb0d93a7b8b6a2a17cf255e865169125ccad4e296f90bde2",
+          "sha1": "297ae9df19e68be8394ea574cd7ba200f30b1b9f",
+          "md5": "7b805bf72f7d43ff7cd0c6c3cb63754c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.9.23"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "myplugin-1.0.0.jar",
+          "url": "myplugin-1.0.0.jar",
+          "size": 3588,
+          "sha512": "0eb9e6677c944c74ae0bac002b9f98b923e3e13280b4630bba408111a8778b0b3c051c536269f1d54a3650ae7eee3890a622483b6138d66662f26b6980243692",
+          "sha256": "54a892c2be4511fecb0d93a7b8b6a2a17cf255e865169125ccad4e296f90bde2",
+          "sha1": "297ae9df19e68be8394ea574cd7ba200f30b1b9f",
+          "md5": "7b805bf72f7d43ff7cd0c6c3cb63754c"
+        }
+      ]
+    }
+  ]
+}
